@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Ismail 👋
 
-<!--
-**Tommy1s1-glitch/Tommy1s1-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer building **Two Strangers** — anonymous chat with strangers, one click to connect, no sign-up.
 
-Here are some ideas to get you started:
+### 🚀 Featured project
+- **[Two Strangers](https://github.com/Twostrangers/two-strangers)** — anonymous chat with strangers
+  - 🌐 Main site: [twostrangers.link](https://twostrangers.link)
+  - 🌐 Site: [twostranger.cv](https://twostranger.cv)
+  - 📖 Arabic README: [README-AR](https://github.com/Twostrangers/two-strangers/blob/main/README-AR.md)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech I use
+`Node.js` · `Socket.IO` · `WebRTC` · `JavaScript` · `HTML` · `CSS`
+
+### 📫 Elsewhere
+- GitHub: [@Twostrangers](https://github.com/Twostrangers)
